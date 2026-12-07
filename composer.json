@@ -1,0 +1,24 @@
+{
+    "name": "arabikit/laravel-hijri",
+    "description": "Umm al-Qura (Hijri) dates for Laravel: conversion both ways, Carbon casts, a validation rule, and month lengths from ICU's table instead of a hand-written one.",
+    "keywords": ["laravel", "hijri", "umalqura", "arabic", "calendar", "dates", "saudi"],
+    "license": "MIT",
+    "type": "library",
+    "authors": [{"name": "Mohamed Haroun"}],
+    "require": {
+        "php": "^8.2",
+        "nesbot/carbon": "^2.72|^3.0",
+        "illuminate/console": "^11.0|^12.0|^13.0",
+        "illuminate/contracts": "^11.0|^12.0|^13.0",
+        "illuminate/support": "^11.0|^12.0|^13.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^9.0|^10.0|^11.0",
+        "phpunit/phpunit": "^10.5|^11.0|^12.0"
+    },
+    "autoload": {"psr-4": {"Arabikit\\Hijri\\": "src/"}},
+    "autoload-dev": {"psr-4": {"Arabikit\\Hijri\\Tests\\": "tests/"}},
+    "extra": {"laravel": {"providers": ["Arabikit\\Hijri\\HijriServiceProvider"]}},
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
